@@ -12,6 +12,7 @@ The following tools are used to launch the above and to launch mods in Smash.
 * [UltimateModManager](https://github.com/ultimate-research/UltimateModManager/releases/latest) - Homebrew application to install Smash mods and allows for dumping of your game's files. <br>*Note*: Yuzu support included. 
 
 <br>
+
 ## Guides
 These guides will aid you in installing the custom firmware listed above and to get your SD card ready for loading mods.
 
