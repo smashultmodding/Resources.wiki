@@ -10,7 +10,7 @@ The following tools are used to launch the above and to launch mods in Smash.
 * [TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI/releases/latest) - A tool to help inject your desired payload to enter CFW.
 * [ARCropolis](https://github.com/Raytwo/ARCropolis/releases/latest) - Plugin that allows for mods to be loaded into Smash.
 * [UltimateModManager](https://github.com/ultimate-research/UltimateModManager/releases/latest) - Homebrew application to install Smash mods and allows for dumping of your game's files. <br>*Note*: Yuzu support included.
-* [sys-ftpd-light](https://github.com/Genwald/sys-ftpd-light/releases/latest) - A tool to allow for 
+* [sys-ftpd-light](https://github.com/Genwald/sys-ftpd-light/releases/latest) - A tool to allow for file transfer over local internet.
 
 <br>
 
