@@ -1,3 +1,6 @@
-Welcome to our Resources page!
+### Welcome to our Resources page!
 
 On the side bar you may find more specific resources separated by topic.
+If you want your resource added, please add an [issue](https://github.com/smashultmodding/Resources/issues).
+
+Have any questions, comments, or concerns? Please consider joining the [Smash Ultimate Modding Hub](https://discord.io/smashultmodding)
