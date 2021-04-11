@@ -24,4 +24,4 @@ These guides will aid you in installing the custom firmware listed above and to 
 
 #### Smash
 * [Ultimate Mods Getting Started Guide](https://gamebanana.com/tuts/12827) - A guide to setting up mods for Smash Ultimate, assumes you already have CFW installed.
-* [Setting up FTP on your Switch] - A guide to help set up FTP to avoid taking out the SD card often.
+* [Setting up FTP on your Switch](https://docs.google.com/document/d/1yxnBW8kGCpl_2qwXUEkLky52OFESkXSi3WX88cwgyVk/edit) - A guide to help set up FTP to avoid taking out the SD card often.
