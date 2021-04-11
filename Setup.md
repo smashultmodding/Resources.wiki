@@ -1,0 +1,24 @@
+## Custom Firmware (CFW)
+The following resources are tools that allow you to use custom firmware on the Switch.
+
+* [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere/releases/latest) - The main custom firmware that allows for mods to be used on the Switch.
+* [Hekate](https://github.com/CTCaer/hekate/releases/latest) - Custom bootloader, also allows for USB connection to transfer files to your SD.
+
+## Tools
+The following tools are used to launch the above and to launch mods in Smash.
+
+* [TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI/releases/latest) - A tool to help inject your desired payload to enter CFW.
+* [ARCropolis](https://github.com/Raytwo/ARCropolis/releases/latest) - Plugin that allows for mods to be loaded into Smash.
+* [UltimateModManager](https://github.com/ultimate-research/UltimateModManager/releases/latest) - Homebrew application to install Smash mods and allows for dumping of your game's files. <br>*Note*: Yuzu support included. 
+
+<br>
+## Guides
+These guides will aid you in installing the custom firmware listed above and to get your SD card ready for loading mods.
+
+#### Switch
+* [Switch SN Checker](https://damota.me/ssnc/checker/) - Use this to check if your Switch is patched or not.
+* [Homebrew Guide](https://switch.homebrew.guide/index) - A guide for getting into CFW.
+<br>*Note*: If the guide asks to make an emuMMC, for Smash, you can choose to skip that step unless you know why you want it.
+
+#### Smash
+* [Ultimate Mods Getting Started Guide](https://gamebanana.com/tuts/12827) - A guide to setting up mods for Smash Ultimate, assumes you already have CFW installed.
