@@ -1,0 +1,18 @@
+## 3D Programs
+These tools will aid in the importing and editing of models for Smash Ultimate. <br>Note that 3ds Max and Maya are both paid programs. Autodesk does offer a one year educational license if you want to use their programs are in school.
+
+* [Blender](https://www.blender.org/download/) - A <u>free</u> 3d program that allows for edits of models, making renders, and editing animations.
+* [3ds Max](https://www.autodesk.com/products/3ds-max) - A paid 3d program that allows for edits of models, making and renders.
+* [Maya](https://www.autodesk.com/products/maya) - A paid 3d program that allows for edits of models, making renders, and editing animations.
+
+## Import Programs
+These tools will aid in setting up your edited 3d model for use in Smash Ultimate.
+* [StudioSB](https://github.com/Ploaj/StudioSB/releases/tag/LatestCommit) - Model program for exporting your edited model to a format readable by Smash Ultimate. Allows for mesh order changes and editing of skeletons.
+* [Cross Mod](https://github.com/Ploaj/SSBHLib/releases) - Model viewer program with an advanced material editor. Allows for multiple folders to be previewed at once (useful for stages).
+* [Mat Lab](https://github.com/Ploaj/SSBHLib/releases) - A command line tool that converts between numatb and XML. This allows for material editing not supported by Cross Mod such as copying a material from one model to another.
+
+## Model Scripts
+These scripts allow the 3d programs listed earlier to open the model formats of Smash Ultimate.
+* [io_scene_numdlb](https://gitlab.com/Worldblender/io_scene_numdlb) - Blender add-on that imports smash models into a scene.
+* [NUMDLB MaxScript](https://www.vg-resource.com/thread-34836.html) - A MAXScript that allows for importing smash models into a scene.
+* [Material Combiner Add-on](https://github.com/Grim-es/material-combiner-addon/releases/latest) - This Blender add-on can assist newer modders in combining their textures onto one UV space without having to deal with UV editing.

@@ -4,3 +4,5 @@
 * Tools
   * [General](https://github.com/smashultmodding/Resources/wiki/General)
   * [Parameters](https://github.com/smashultmodding/Resources/wiki/Parameters)
+* Character/Stages
+  * [Models](https://github.com/smashultmodding/Resources/wiki/Models)

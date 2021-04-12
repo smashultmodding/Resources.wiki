@@ -19,11 +19,11 @@ The following tools are used to launch CFW or to launch/manage mods for Smash.
 ## Guides
 These guides will aid you in installing the custom firmware listed above and to get your SD card ready for loading mods.
 
-#### Switch
+### Switch
 * [Switch SN Checker](https://damota.me/ssnc/checker/) - Use this to check if your Switch is patched or not.
 * [Homebrew Guide](https://switch.homebrew.guide/index) - A guide for getting into CFW.
 <br>*Note*: If the guide asks to make an emuMMC, for Smash, you can choose to skip that step unless you know why you want it.
 
-#### Smash
+### Smash
 * [Ultimate Mods Getting Started Guide](https://gamebanana.com/tuts/12827) - A guide to setting up mods for Smash Ultimate, assumes you already have CFW installed.
 * [Setting up FTP on your Switch](https://docs.google.com/document/d/1D6quBoe9tI1mxdnDkSZWCTSJf5NWR6CrMwTUTscjL_k/edit) - A guide written by [Salomé](https://twitter.com/salometbh) to help set up FTP to avoid taking out the SD card often. <br>Please scroll to the <u>bottom</u> of the guide to the "How to add mods to your Switch without taking your SD card out" section.
