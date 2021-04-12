@@ -2,7 +2,7 @@
 These tools will aid in the importing and editing of models for Smash Ultimate. <br>Note that 3ds Max and Maya are both paid programs. Autodesk does offer a one year educational license if you want to use their programs are in school.
 
 * [Blender](https://www.blender.org/download/) - A <u>free</u> 3d program that allows for edits of models, making renders, and editing animations.
-* [3ds Max](https://www.autodesk.com/products/3ds-max) - A paid 3d program that allows for edits of models, making and renders.
+* [3ds Max](https://www.autodesk.com/products/3ds-max) - A paid 3d program that allows for edits of models, and making renders.
 * [Maya](https://www.autodesk.com/products/maya) - A paid 3d program that allows for edits of models, making renders, and editing animations.
 
 ## Import Programs
