@@ -6,3 +6,4 @@
   * [Parameters](https://github.com/smashultmodding/Resources/wiki/Parameters)
 * Character/Stages
   * [Models](https://github.com/smashultmodding/Resources/wiki/Models)
+  * [Stages](https://github.com/smashultmodding/Resources/wiki/Stages)
