@@ -7,12 +7,13 @@ These tools will aid in the importing and editing of models for Smash Ultimate. 
 
 ## Import Programs
 These tools will aid in setting up your edited 3d model for use in Smash Ultimate.
-* [StudioSB](https://github.com/Ploaj/StudioSB/releases/tag/LatestCommit) - Model program for exporting your edited model to a format readable by Smash Ultimate. Allows for mesh order changes and editing of skeletons.
+* [smash-ultimate-blender](https://github.com/ssbucarlos/smash-ultimate-blender) - A Blender plugin that imports and exports Smash models. This also includes the helper bone tool for online safe imports of differing model proportions.
+* [StudioSB](https://github.com/Ploaj/StudioSB/releases/tag/LatestCommit) - Model program for exporting your edited model to a format readable by Smash Ultimate. Allows for mesh order changes and editing of skeletons. (You need this if you do not use Blender)
 * [Cross Mod](https://github.com/Ploaj/SSBHLib/releases) - Model viewer program with an advanced material editor. Allows for multiple folders to be previewed at once (useful for stages).
 * [Mat Lab](https://github.com/Ploaj/SSBHLib/releases) - A command line tool that converts between numatb and XML. This allows for material editing not supported by Cross Mod such as copying a material from one model to another.
 
 ## Model Scripts
 These scripts allow the 3d programs listed earlier to open the model formats of Smash Ultimate.
-* [io_scene_numdlb](https://gitlab.com/Worldblender/io_scene_numdlb) - Blender add-on that imports smash models into a scene.
+* smash-ultimate-blender - Linked above, allows you to import your model and preview it in Blender. (Useful for visualizing stage materials)
 * [NUMDLB MaxScript](https://www.vg-resource.com/thread-34836.html) - A MAXScript that allows for importing smash models into a scene.
 * [Material Combiner Add-on](https://github.com/Grim-es/material-combiner-addon/releases/latest) - This Blender add-on can assist newer modders in combining their textures onto one UV space without having to deal with UV editing.
